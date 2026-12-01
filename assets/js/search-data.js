@@ -62,7 +62,7 @@ ninja.data = [{
               window.location.href = "/projects/14_composite_airbag_case/";
             },},{id: "projects-rulix",
           title: 'RULix',
-          description: "A foundation model for zero-shot remaining useful life prediction, pre-trained only on synthetic run-to-failure data.",
+          description: "A synthetically pretrained foundation model for remaining useful life prediction without fine-tuning.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/15_remaining_useful_life/";
             },},{id: "projects-image-anomaly-detection",
