@@ -183,8 +183,15 @@ ul.task-list input[type="checkbox"] {
       margin-bottom: 0;
     }
 
+    // Title right under the image (article h2 spacing does not apply to card titles)
     .card-title {
       font-size: 1.25rem;
+      margin: 0 0 0.25rem;
+    }
+
+    // Period under the card title: readable in light and dark mode (Bootstrap's grey had 3.5:1 on dark)
+    .text-muted {
+      color: var(--global-text-color-light) !important;
     }
   }
 
@@ -372,15 +379,6 @@ ul.task-list input[type="checkbox"] {
 @media only screen and (max-width: 400px) {
   .wechat-modal > img {
     width: 100%;
-  }
-}
-
-// Distill
-
-.distill {
-  a:hover {
-    border-bottom-color: var(--global-theme-color);
-    text-decoration: none;
   }
 }
 

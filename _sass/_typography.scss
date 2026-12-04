@@ -295,18 +295,6 @@ pre {
       margin-bottom: 0.4rem;
     }
 
-    p a,
-    li a {
-      text-decoration: underline;
-      text-decoration-color: var(--global-divider-color);
-      text-underline-offset: 0.15em;
-
-      &:hover,
-      &:focus-visible {
-        text-decoration-color: currentColor;
-      }
-    }
-
     p code,
     li code {
       color: var(--global-text-color);
@@ -314,5 +302,21 @@ pre {
       padding: 0.1em 0.35em;
       border-radius: 3px;
     }
+  }
+}
+
+// Links in running text carry a quiet underline, like on mgeipel.github.io, so they do not rely on colour
+// alone: on the home page, in the news, on project pages and in posts. Buttons and icons are not affected.
+article p a,
+article li a,
+article td a,
+.news td a {
+  text-decoration: underline;
+  text-decoration-color: var(--global-divider-color);
+  text-underline-offset: 0.15em;
+
+  &:hover,
+  &:focus-visible {
+    text-decoration-color: currentColor;
   }
 }
