@@ -6,5 +6,6 @@ period: 09/2026
 importance: 2
 img: assets/img/projects/talk_tabular_fm.png
 category: Talks and notes
+sitemap: false
 redirect: /blog/2026/tabular-foundation-models/
 ---

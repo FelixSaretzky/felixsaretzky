@@ -7,5 +7,6 @@ importance: 3
 img: assets/img/projects/reference_manager_agent.png
 img_fit: contain
 category: Talks and notes
+sitemap: false
 redirect: /blog/2026/reference-manager-as-agent-tool/
 ---

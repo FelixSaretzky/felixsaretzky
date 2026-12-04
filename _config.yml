@@ -8,9 +8,21 @@ middle_name:
 last_name: Saretzky
 contact_note:
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Personal academic website for research on decision making in uncertain environments and causal artificial intelligence.
+  Dr. Felix Saretzky works on causal AI and decision making under uncertainty: causal and tabular foundation models, prescriptive maintenance, remaining useful life prediction and root cause analysis in manufacturing.
 footer_text: # optional text in the footer (left empty: the footer only shows the visit count)
-keywords: manufacturing, production engineering, causal AI, causal inference, academic website # add your own keywords or leave empty
+keywords: Felix Saretzky, causal AI, causal inference, causal foundation models, tabular foundation models, prior-data fitted networks, prescriptive maintenance, predictive maintenance, remaining useful life, root cause analysis, OEE, manufacturing, University of Luxembourg
+knows_about: # research topics for search engines (structured data on the home page)
+  - Causal artificial intelligence
+  - Causal inference
+  - Causal foundation models
+  - Tabular foundation models
+  - Prior-data fitted networks
+  - Decision making under uncertainty
+  - Prescriptive maintenance
+  - Predictive maintenance
+  - Remaining useful life prediction
+  - Root cause analysis
+  - Manufacturing
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: favicon.svg # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -66,7 +78,7 @@ max_width: 930px
 # see https://schema.org/docs/faq.html for more information
 serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: true # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+og_image: assets/img/og_preview.png # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -215,6 +227,12 @@ defaults:
       path: "assets"
     values:
       sitemap: false
+  # News items appear inline on the home page, their own short pages need no search entry
+  - scope:
+      path: ""
+      type: news
+    values:
+      sitemap: false
 
 sass:
   style: compressed
@@ -267,10 +285,10 @@ scholar:
 # Display different badges withs stats for your publications
 # Customize badge behavior in _layouts/bib.liquid
 enable_publication_badges:
-  altmetric: true # Altmetric badge (Customization options: https://badge-docs.altmetric.com/index.html)
-  dimensions: true # Dimensions badge (Customization options: https://badge.dimensions.ai/)
-  google_scholar: true # Google Scholar badge (https://scholar.google.com/intl/en/scholar/citations.html)
-  inspirehep: true # Inspire HEP badge (https://help.inspirehep.net/knowledge-base/citation-metrics/)
+  altmetric: false # Altmetric badge (Customization options: https://badge-docs.altmetric.com/index.html)
+  dimensions: false # Dimensions badge (Customization options: https://badge.dimensions.ai/)
+  google_scholar: false # Google Scholar badge (https://scholar.google.com/intl/en/scholar/citations.html)
+  inspirehep: false # Inspire HEP badge (https://help.inspirehep.net/knowledge-base/citation-metrics/)
 
 # Filter out certain bibtex entry keywords used internally from the bib output
 filtered_bibtex_keywords:
@@ -365,7 +383,7 @@ enable_google_verification: false # enables google site verification
 enable_bing_verification: false # enables bing site verification
 enable_cookie_consent: false # enables GDPR-compliant cookie consent dialog (https://github.com/orestbida/cookieconsent)
 enable_masonry: true # enables automatic project cards arrangement
-enable_math: true # enables math typesetting (uses MathJax)
+enable_math: false # enables math typesetting (uses MathJax)
 enable_tooltips: false # enables automatic tooltip links generated for each section titles on pages and posts
 enable_darkmode: true # enables switching between light/dark modes
 enable_navbar_social: false # enables displaying social links in the navbar on the about page

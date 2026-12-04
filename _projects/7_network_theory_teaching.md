@@ -7,5 +7,6 @@ importance: 1
 img: assets/img/projects/network_theory.png
 img_fit: contain
 category: Teaching and supervision
+sitemap: false
 redirect: /teaching/
 ---

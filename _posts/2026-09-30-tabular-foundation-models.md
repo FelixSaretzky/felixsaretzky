@@ -2,6 +2,7 @@
 layout: post
 title: Tabular foundation models, from my AI Austria talk
 date: 2026-09-30
+og_image: assets/img/projects/talk_tabular_fm.png
 description: Slides, the hands-on notebook, and a reading list on tabular foundation models and what they mean for maintenance.
 tags: [tabular-foundation-models, maintenance]
 categories: talk

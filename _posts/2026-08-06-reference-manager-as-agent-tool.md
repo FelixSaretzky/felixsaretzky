@@ -3,6 +3,7 @@ layout: post
 title: Literature research with Claude and Zotero
 date: 2026-08-06
 last_updated: 2026-10-30
+og_image: assets/img/projects/reference_manager_agent.png
 description: A visual setup guide. One question to an AI agent searches the papers you already have and the ones you are missing, and every answer cites a paper you can open.
 tags: [tooling, workflow, literature]
 categories: method
