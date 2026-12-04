@@ -141,9 +141,6 @@ GEM
       safe_yaml (~> 1.0)
       terminal-table (>= 1.8, < 4.0)
       webrick (~> 1.7)
-    jekyll-archives-v2 (0.0.7)
-      activesupport
-      jekyll (>= 3.6, < 5.0)
     jekyll-cache-bust (0.0.1)
       jekyll (>= 3.6, < 5.0)
     jekyll-email-protect (1.1.0)
@@ -163,8 +160,6 @@ GEM
       jekyll (~> 4.0)
       json-minify (~> 0.0.3)
       terser (~> 1.2.3)
-    jekyll-paginate-v2 (3.0.0)
-      jekyll (>= 3.0, < 5.0)
     jekyll-regex-replace (1.1.0)
     jekyll-sass-converter (3.1.0)
       sass-embedded (~> 1.75)
@@ -303,7 +298,6 @@ DEPENDENCIES
   httparty
   jekyll
   jekyll-3rd-party-libraries
-  jekyll-archives-v2
   jekyll-cache-bust
   jekyll-email-protect
   jekyll-feed
@@ -312,7 +306,6 @@ DEPENDENCIES
   jekyll-jupyter-notebook
   jekyll-link-attributes
   jekyll-minifier
-  jekyll-paginate-v2
   jekyll-regex-replace
   jekyll-scholar
   jekyll-sitemap

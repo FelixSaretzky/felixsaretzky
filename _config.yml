@@ -93,10 +93,6 @@ blog_description: research notes on manufacturing, production engineering, and c
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
-# Pagination
-pagination:
-  enabled: true
-
 related_blog_posts:
   enabled: true
   max_related: 5
@@ -175,6 +171,7 @@ exclude:
   - AGENTS.md
   - bin/
   - CLAUDE.md
+  - CLAUDE.local.md
   - Dockerfile
   - docker-compose.yml
   - docker-compose-slim.yml
@@ -194,7 +191,6 @@ keep_files:
 # Plug-ins
 plugins:
   - jekyll-3rd-party-libraries
-  - jekyll-archives-v2
   - jekyll-cache-bust
   - jekyll-email-protect
   - jekyll-feed
@@ -203,7 +199,6 @@ plugins:
   - jekyll-jupyter-notebook
   - jekyll-link-attributes
   - jekyll-minifier
-  - jekyll-paginate-v2
   - jekyll-regex-replace
   - jekyll/scholar
   - jekyll-sitemap
@@ -239,23 +234,6 @@ jekyll-minifier:
 terser:
   compress:
     drop_console: true
-
-# -----------------------------------------------------------------------------
-# Jekyll Archives
-# -----------------------------------------------------------------------------
-
-jekyll-archives:
-  posts:
-    enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
-    permalinks:
-      year: "/blog/:year/"
-      tags: "/blog/:type/:name/"
-      categories: "/blog/:type/:name/"
-  books:
-    enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
-
-display_tags: ["tooling", "workflow", "literature"] # these tags will be displayed on the front page of your blog
-display_categories: ["method"] # these categories will be displayed on the front page of your blog
 
 # -----------------------------------------------------------------------------
 # Jekyll Scholar
