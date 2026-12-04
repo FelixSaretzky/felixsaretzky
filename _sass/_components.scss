@@ -442,3 +442,9 @@ table.table-sm {
     padding-bottom: 0.6rem;
   }
 }
+
+// News: the ISO date stays on one line, also on phones
+.news th[scope="row"] {
+  white-space: nowrap;
+  padding-right: 1rem;
+}
