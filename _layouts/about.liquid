@@ -14,8 +14,9 @@ layout: default
       rounded' %}
         {% endif %}
         {% capture sizes %}(min-width: 576px) 180px, 124px{% endcapture %}
+        {% capture profile_alt %}Portrait of {{ site.first_name }} {{ site.last_name }}{% endcapture %}
         {%
-          include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
+          include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=profile_alt
           cache_bust=true
         %}
       {% endif %}

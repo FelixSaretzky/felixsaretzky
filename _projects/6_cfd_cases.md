@@ -4,7 +4,8 @@ title: CFD case studies
 description: Four flow and heat transfer cases in ANSYS Fluent and CFX, from meshing to validation.
 period: 2019
 importance: 4
-img: assets/img/projects/cfd_case.gif
+img: assets/img/projects/cfd_case_poster.jpg
+video: assets/video/projects/cfd_case.mp4
 category: Simulation
 ---
 
@@ -19,7 +20,7 @@ category: Simulation
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-8 mt-3 mt-md-0 text-center">
-    <img src="{{ '/assets/img/projects/cfd_case.gif' | relative_url }}" class="img-fluid rounded z-depth-1" alt="Transient simulation of a brake disk heating up (ANSYS).">
+    <video src="{{ '/assets/video/projects/cfd_case.mp4' | relative_url }}" poster="{{ '/assets/img/projects/cfd_case_poster.jpg' | relative_url }}" class="img-fluid rounded z-depth-1" autoplay loop muted playsinline aria-label="Transient simulation of a brake disk heating up (ANSYS)."></video>
   </div>
 </div>
 <div class="caption">

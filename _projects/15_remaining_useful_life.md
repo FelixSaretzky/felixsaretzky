@@ -4,13 +4,14 @@ title: RULix
 description: A synthetically pretrained foundation model for remaining useful life prediction without fine-tuning.
 period: 2026
 importance: 2
-img: assets/img/projects/rulix_card.gif
+img: assets/img/projects/rulix_card_poster.jpg
+video: assets/video/projects/rulix_card.mp4
 category: AI for maintenance
 ---
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-4 mt-3 mt-md-0 text-center">
-    <img src="{{ '/assets/img/projects/rulix_cauldron.gif' | relative_url }}" class="img-fluid" style="max-width: 200px;" alt="A cauldron over a small fire. Health-index curves rise from it and fall to their failure points.">
+    <video src="{{ '/assets/video/projects/rulix_cauldron.mp4' | relative_url }}" poster="{{ '/assets/img/projects/rulix_cauldron_poster.jpg' | relative_url }}" class="img-fluid" style="max-width: 200px;" autoplay loop muted playsinline aria-label="A cauldron over a small fire. Health-index curves rise from it and fall to their failure points."></video>
   </div>
 </div>
 <div class="caption">

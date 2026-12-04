@@ -4,13 +4,14 @@ title: Euro NCAP MPDB crash simulation
 description: Setting up the 2020 Euro NCAP barrier test in LS-DYNA and comparing it with car-to-car crashes.
 period: 04/2019 – 08/2019
 importance: 2
-img: assets/img/projects/mpdb_crash.gif
+img: assets/img/projects/mpdb_crash_poster.jpg
+video: assets/video/projects/mpdb_crash.mp4
 category: Simulation
 ---
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-10 mt-3 mt-md-0">
-    <img src="{{ '/assets/img/projects/mpdb_crash.gif' | relative_url }}" class="img-fluid rounded z-depth-1" alt="Simulated car-to-car crash">
+    <video src="{{ '/assets/video/projects/mpdb_crash.mp4' | relative_url }}" poster="{{ '/assets/img/projects/mpdb_crash_poster.jpg' | relative_url }}" class="img-fluid rounded z-depth-1" autoplay loop muted playsinline aria-label="Simulated car-to-car crash"></video>
   </div>
 </div>
 <div class="caption">

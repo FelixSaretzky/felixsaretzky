@@ -4,13 +4,14 @@ title: "Supervision: Pick-and-place simulation for root cause analysis"
 description: A master's thesis that built a simulated assembly line to test root cause methods with known faults.
 period: 2024
 importance: 2
-img: assets/img/projects/pick_and_place.gif
+img: assets/img/projects/pick_and_place_poster.jpg
+video: assets/video/projects/pick_and_place.mp4
 category: Teaching and supervision
 ---
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-10 mt-3 mt-md-0">
-    <img src="{{ '/assets/img/projects/pick_and_place.gif' | relative_url }}" class="img-fluid rounded z-depth-1" alt="Two delta robots pick parts from three conveyors in the simulated assembly line.">
+    <video src="{{ '/assets/video/projects/pick_and_place.mp4' | relative_url }}" poster="{{ '/assets/img/projects/pick_and_place_poster.jpg' | relative_url }}" class="img-fluid rounded z-depth-1" autoplay loop muted playsinline aria-label="Two delta robots pick parts from three conveyors in the simulated assembly line."></video>
   </div>
 </div>
 <div class="caption">
