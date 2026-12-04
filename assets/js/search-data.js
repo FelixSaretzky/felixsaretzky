@@ -16,13 +16,6 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "nav-cv",
-          title: "CV",
-          description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/cv/";
-          },
         },{id: "news-ws-2026-27-i-am-building-the-browser-based-exercise-track-for-fundamentals-of-network-theory-at-the-university-of-luxembourg-try-the-notebooks",
           title: 'WS 2026/27: I am building the browser-based exercise track for Fundamentals of Network...',
           description: "",
