@@ -25,6 +25,4 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-My research focuses on decision making in uncertain environments and causal artificial intelligence. In my doctoral thesis at the University of Luxembourg I developed [PriMa-Causa](/projects/1_prima_causa/), a causal foundation model that ranks maintenance actions by their effect on production-line performance. I also work on [tabular foundation models](/blog/2026/tabular-foundation-models/) and [RULix](/projects/15_remaining_useful_life/), a foundation model for remaining useful life prediction.
-
-**Research interests:** causal inference · causal and tabular foundation models · prescriptive and predictive maintenance · remaining useful life prediction · [root cause analysis](/projects/2_root_cause_networks/) in manufacturing
+My research focuses on decision making in uncertain environments and causal artificial intelligence. In my dissertation at the University of Luxembourg I developed [PriMa-Causa](/projects/1_prima_causa/), a causal foundation model that ranks maintenance actions by their effect on production-line performance. I also work on [tabular foundation models](/blog/2026/tabular-foundation-models/) and [RULix](/projects/15_remaining_useful_life/), a foundation model for remaining useful life prediction.
