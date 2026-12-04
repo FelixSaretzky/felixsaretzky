@@ -1,76 +1,42 @@
-# Agent Guidelines for al-folio
+# Agent guide for felixsaretzky.github.io
 
-A simple, clean, and responsive Jekyll theme for academics.
+Felix Saretzky's personal academic website. Jekyll site, originally based on the al-folio theme and trimmed down to what the site uses. Live at https://felixsaretzky.github.io/.
 
-## Quick Links by Role
+## Structure
 
-- **Are you a coding agent?** → Read [`.github/copilot-instructions.md`](.github/copilot-instructions.md) first (tech stack, build, CI/CD, common pitfalls & solutions)
-- **Customizing the site?** → See [`.github/agents/customize.agent.md`](.github/agents/customize.agent.md)
-- **Writing documentation?** → See [`.github/agents/docs.agent.md`](.github/agents/docs.agent.md)
+- `_pages/`: About (home page), projects & more, Teaching, News, 404. `cv.md` and `publications.md` exist only locally (gitignored) until their content is ready.
+- `_projects/`: one file per project card and page. Front matter: `title`, `description`, `period` (shown under the title), `importance`, `category`, `img` (card image), optional `video` (looping MP4, `img` is then its poster frame), `img_fit: contain` for diagrams, `redirect` plus `sitemap: false` for cards that point to a post or page.
+- `_posts/`: blog posts with `layout: post`. `og_image` sets the link preview image.
+- `_news/`: short inline news items on the home page.
+- `_layouts/`: `default`, `page`, `post`, `about`, plus `cv` and `bib`, kept for the CV and publications pages.
+- `_sass/_typography.scss`: article style after mgeipel.github.io (system font headings, Georgia text, 640 px column, date under the title).
+- `assets/img/projects/` for images and poster frames, `assets/video/projects/` for animations. Use MP4 videos (`autoplay loop muted playsinline`) instead of GIFs.
+- Work in progress kept local (gitignored): the agentic maintenance post and its project card.
 
-## Essential Commands
+## Build locally
 
-### Local Development (Docker)
-
-The recommended approach is using Docker.
+Ruby 3.3 and ImageMagick come from Homebrew, the gems live in `vendor/`.
 
 ```bash
-# Initial setup & start dev server
-docker compose pull && docker compose up
-# Site runs at http://localhost:8080
-
-# Rebuild after changing dependencies or Dockerfile
-docker compose up --build
-
-# Stop containers and free port 8080
-docker compose down
+export PATH="/opt/homebrew/opt/ruby@3.3/bin:$PATH"
+bundle install
+bundle exec jekyll serve        # http://localhost:4000, includes the local-only pages
+JEKYLL_ENV=production bundle exec jekyll build
 ```
 
-### Pre-Commit Checklist
+## Before every commit
 
-Before every commit, you **must** run these steps:
+1. `npx prettier --write` on the changed files.
+2. Build locally and check the affected pages in light and dark mode and at phone width (390 px).
+3. Commit messages follow `.github/GIT_WORKFLOW.md` (`feat:`, `fix:`, `style:`, `docs:`, `chore:`, `config:`, `perf:`).
 
-1.  **Format Code:**
-    ```bash
-    # (First time only)
-    npm install --save-dev prettier @shopify/prettier-plugin-liquid
-    # Format all files
-    npx prettier . --write
-    ```
-2.  **Build Locally & Verify:**
+## Rules
 
-    ```bash
-    # Rebuild the site
-    docker compose up --build
+- Commit and push only when Felix asks. Everything in git appears under his identity only, never with AI attribution (see `CLAUDE.local.md`).
+- Text written for the site uses no em dashes and no semicolons.
+- Keep `google_site_verification` in `_config.yml`: it keeps the Google Search Console verification.
+- Do not hide text for search engines. Research topics for Google live in `knows_about` and `description` in `_config.yml` (structured data and meta tags).
 
-    # Verify by visiting http://localhost:8080.
-    # Check navigation, pages, images, and dark mode.
-    ```
+## Deploy
 
-## Critical Configuration
-
-When modifying `_config.yml`, these **must be updated together**:
-
-- **Personal site:** `url: https://username.github.io` + `baseurl:` (empty)
-- **Project site:** `url: https://username.github.io` + `baseurl: /repo-name/`
-- **YAML errors:** Quote strings with special characters: `title: "My: Cool Site"`
-
-## Development Workflow
-
-- **Git & Commits:** For commit message format and Git practices, see [.github/GIT_WORKFLOW.md](.github/GIT_WORKFLOW.md).
-- **Code-Specific Instructions:** Consult the relevant instruction file for your code type.
-
-| File Type                                     | Instruction File                                                                                |
-| --------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| Markdown content (`_posts/`, `_pages/`, etc.) | [markdown-content.instructions.md](.github/instructions/markdown-content.instructions.md)       |
-| YAML config (`_config.yml`, `_data/`)         | [yaml-configuration.instructions.md](.github/instructions/yaml-configuration.instructions.md)   |
-| BibTeX (`_bibliography/`)                     | [bibtex-bibliography.instructions.md](.github/instructions/bibtex-bibliography.instructions.md) |
-| Liquid templates (`_includes/`, `_layouts/`)  | [liquid-templates.instructions.md](.github/instructions/liquid-templates.instructions.md)       |
-| JavaScript (`_scripts/`)                      | [javascript-scripts.instructions.md](.github/instructions/javascript-scripts.instructions.md)   |
-
-## Common Issues
-
-For troubleshooting, see:
-
-- [Common Pitfalls & Workarounds](.github/copilot-instructions.md#common-pitfalls--workarounds) in copilot-instructions.md
-- [GitHub Issues](https://github.com/alshedivat/al-folio/issues) to search for your specific problem.
+`.github/workflows/deploy.yml` runs on every push to `main`: Jekyll build, PurgeCSS, fresh `?v=` hashes for the purged CSS files, then deploy to the `gh-pages` branch. GitHub Pages lets browsers cache pages for up to 10 minutes.

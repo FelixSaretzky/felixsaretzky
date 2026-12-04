@@ -16,7 +16,6 @@
   --global-footer-bg-color: #{v.$latte-crust};
   --global-footer-text-color: #{v.$latte-subtext1};
   --global-footer-link-color: #{v.$latte-text};
-  --global-distill-app-color: #{v.$latte-subtext0};
   --global-divider-color: #{v.$latte-surface0};
   --global-card-bg-color: #{v.$latte-mantle};
   --global-highlight-color: #{v.$latte-red};
@@ -81,7 +80,6 @@ html[data-theme="dark"] {
   --global-footer-bg-color: #{v.$mocha-crust};
   --global-footer-text-color: #{v.$mocha-subtext0};
   --global-footer-link-color: #{v.$mocha-text};
-  --global-distill-app-color: #{v.$mocha-subtext0};
   --global-divider-color: #{v.$mocha-surface1};
   --global-card-bg-color: #{v.$mocha-mantle};
   --global-highlight-color: #{v.$mocha-red};
