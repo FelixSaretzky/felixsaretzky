@@ -17,3 +17,7 @@ vendor
 _posts/2026-11-24-agentic-maintenance.md
 _projects/21_blog_agentic_maintenance.md
 assets/img/projects/agentic_maintenance.png
+
+# CV and publications pages: kept local, not published on the website
+_pages/cv.md
+_pages/publications.md
