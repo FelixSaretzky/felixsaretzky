@@ -66,7 +66,11 @@
 {% assign preview_image = page.og_image | default: page.img | default: site.og_image %}
 {% if preview_image %}
   {% unless preview_image contains '://' %}
-    {% assign preview_image = preview_image | remove_first: '/' | prepend: '/' | prepend: site.baseurl | prepend: site.url %}
+    {% assign first_char = preview_image | slice: 0 %}
+    {% if first_char != '/' %}
+      {% assign preview_image = preview_image | prepend: '/' %}
+    {% endif %}
+    {% assign preview_image = preview_image | prepend: site.baseurl | prepend: site.url %}
   {% endunless %}
 {% endif %}
 
