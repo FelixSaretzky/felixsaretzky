@@ -115,46 +115,6 @@
   }
 }
 
-.navbar-toggler {
-  .icon-bar {
-    display: block;
-    width: 22px;
-    height: 2px;
-    background-color: var(--global-text-color);
-    border-radius: 1px;
-    margin-bottom: 4px;
-    transition: all 0.2s;
-  }
-
-  .top-bar {
-    transform: rotate(45deg);
-    transform-origin: 10% 10%;
-  }
-
-  .middle-bar {
-    opacity: 0;
-  }
-
-  .bottom-bar {
-    transform: rotate(-45deg);
-    transform-origin: 10% 90%;
-  }
-}
-
-.navbar-toggler.collapsed {
-  .top-bar {
-    transform: rotate(0);
-  }
-
-  .middle-bar {
-    opacity: 1;
-  }
-
-  .bottom-bar {
-    transform: rotate(0);
-  }
-}
-
 #light-toggle {
   padding: 0;
   border: 0;
@@ -172,9 +132,29 @@
   }
 }
 
-@media (min-width: 576px) {
-  #light-toggle {
-    transform: translateY(4px);
+// The theme toggle sits in the row of links on every screen width
+#light-toggle {
+  transform: translateY(4px);
+}
+
+// Phones: brand and links share one row (or wrap to a second one), with tighter spacing
+@media (max-width: 575.98px) {
+  .navbar {
+    // On very narrow phones the links move to a second row instead of running off the screen
+    > .container {
+      flex-wrap: wrap;
+    }
+
+    .navbar-brand {
+      font-size: 1rem;
+      margin-right: 0.25rem;
+    }
+
+    .navbar-nav .nav-link {
+      padding-left: 0.35rem;
+      padding-right: 0.35rem;
+      white-space: nowrap;
+    }
   }
 }
 
