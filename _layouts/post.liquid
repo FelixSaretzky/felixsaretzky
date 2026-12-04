@@ -8,15 +8,17 @@ layout: default
   </style>
 {% endif %}
 
-<div class="post">
+<div class="post article">
   <header class="post-header">
     <h1 class="post-title">{{ page.title }}</h1>
     {% assign last_date = page.last_modified_at | default: page.last_updated %}
-    <p class="post-meta">
-      Created on {{ page.date | date: '%B %d, %Y' }}
-      {%- if page.author %} by {{ page.author }}{% endif -%}
-      {%- if last_date %}, last updated on {{ last_date | date: '%B %d, %Y' }}{% endif -%}
-      {%- if page.meta %} • {{ page.meta }}{% endif %}
+    <p class="post-date">
+      <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y-%m-%d' }}</time>
+      {%- if last_date -%}
+        , updated <time datetime="{{ last_date | date: '%Y-%m-%d' }}">{{ last_date | date: '%Y-%m-%d' }}</time>
+      {%- endif -%}
+      {%- if page.author %} · {{ page.author }}{% endif -%}
+      {%- if page.meta %} · {{ page.meta }}{% endif %}
     </p>
   </header>
 
