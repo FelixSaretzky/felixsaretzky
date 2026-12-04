@@ -78,6 +78,16 @@ jobs:
         run: |
           npm install -g purgecss
           purgecss -c purgecss.config.js
+      - name: Refresh CSS cache-busting hashes 🔁
+        # PurgeCSS rewrites the CSS after Jekyll set the ?v= hashes. A fresh hash for every purged file
+        # stops browsers from pairing new HTML with an old cached stylesheet (for example a broken navbar).
+        run: |
+          for f in _site/assets/css/*.css; do
+            name=$(basename "$f")
+            pattern=$(printf '%s' "$name" | sed 's/\./\\./g')
+            hash=$(md5sum "$f" | cut -c1-32)
+            grep -rlZ --include='*.html' "${name}?v=" _site | xargs -0 -r sed -i -E "s|${pattern}\?v=[0-9a-f]+|${name}?v=${hash}|g"
+          done
       - name: Deploy 🚀
         if: github.event_name != 'pull_request'
         uses: JamesIves/github-pages-deploy-action@v4
