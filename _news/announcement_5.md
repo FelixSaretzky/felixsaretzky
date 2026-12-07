@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I received my doctoral diploma from the University of Luxembourg together with the Prix Lanners 2026 of the Nicolas and Jean-Paul Lanners Foundation for my [doctoral thesis](https://hdl.handle.net/10993/69383) _PriMa-Causa: Causal Prescriptive Maintenance_.
+I was awarded the Prix Lanners 2026 by the Nicolas and Jean-Paul Lanners Foundation for my [doctoral thesis](https://hdl.handle.net/10993/69383) at the University of Luxembourg.
