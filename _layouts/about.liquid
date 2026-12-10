@@ -88,3 +88,7 @@ layout: default
     {% endif %}
   </article>
 </div>
+
+<!-- Ambient network in the page margins, wide screens only -->
+<canvas id="network-bg" aria-hidden="true"></canvas>
+<script defer src="{{ '/assets/js/network-bg.js' | relative_url | bust_file_cache }}"></script>

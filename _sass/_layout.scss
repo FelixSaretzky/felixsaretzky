@@ -33,6 +33,16 @@ body.sticky-bottom-footer {
   max-width: v.$max-content-width;
 }
 
+// Ambient network in the margins of the home page (assets/js/network-bg.js)
+#network-bg {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+
 // Profile
 .profile {
   img {
